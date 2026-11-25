@@ -62,9 +62,9 @@ function card(v){const c=el('section','card');const h=el('div','head');h.append(
  const b=el('div','btns');const z=el('button','','Download zip');z.onclick=()=>zip(z,v);
  const t=el('button','','Copy TikTok caption');t.dataset.k='tt';t.onclick=()=>copy(t,v.tiktok);
  const i=el('button','','Copy Instagram caption');i.dataset.k='ig';i.onclick=()=>copy(i,v.insta);
- const ti=el('button','','Copy title');ti.dataset.k='ti';ti.onclick=()=>copy(ti,v.title);const ph=el('button','primary','Save photos (camera roll)');ph.onclick=()=>photos(ph,v);try{new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){prep(v);o.disconnect()}}).observe(c)}catch(e){}b.append(ph,z,t,i,ti);c.append(b);
+ const ti=el('button','','Copy title');ti.dataset.k='ti';ti.onclick=()=>copy(ti,v.title);const ph=el('button','primary','Save photos (camera roll)');ph.onclick=()=>photos(ph,v);try{new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){prep(v);o.disconnect()}}).observe(c)}catch(e){}b.append(ph,z,t);if(v.insta)b.append(i);b.append(ti);if(v.warn)c.insertBefore(el('p','hint','⚠ '+v.warn),s);c.append(b);
  c.append(el('p','hint','Slides are in posting order. On a phone, press and hold a slide to save it.'));
- for(const [k,l,tx] of [['tt','TikTok caption',v.tiktok],['ig','Instagram caption',v.insta],['ti','Title',v.title]]){const d=el('details');d.dataset.k=k;d.append(el('summary','',l),el('pre','',tx));c.append(d)}
+ for(const [k,l,tx] of [['tt','TikTok caption',v.tiktok],['ig','Instagram caption',v.insta],['ti','Title',v.title]].filter(r=>r[2])){const d=el('details');d.dataset.k=k;d.append(el('summary','',l),el('pre','',tx));c.append(d)}
  return c}
 const days=[...new Set(VIDEOS.map(v=>v.date))];
 const topbar=el('div');topbar.append(el('h1','','TripFlux weekly pack'),el('p','sub',VIDEOS.length?'Post the slides in order, then paste the caption. Twelve o’clock and six o’clock slots.':'Nothing queued.'));app.append(topbar);

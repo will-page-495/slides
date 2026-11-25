@@ -25,7 +25,7 @@ for x in vids:
         items.append({'full':full,'th':th,'name':fn})
     folder=items[0]['full'].split('/')[1]
     title=x['title']
-    data.append({'doc':x['doc'],'date':x['date'],'time':x['when'][11:16],'title':title,'tiktok':x['tiktok_text'],'insta':x['ig_text'],'slides':items,'folder':folder})
+    data.append({'doc':x['doc'],'date':x['date'],'time':x['when'][11:16],'title':title,'tiktok':x['tiktok_text'],'insta':x.get('ig_text',''),'warn':x.get('warn',''),'slides':items,'folder':folder})
 tpl=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'pack_template.html')).read()
 open(os.path.join(a.out,'index.html'),'w').write(tpl.replace('/*DATA*/[]',json.dumps(data,ensure_ascii=False)))
 json.dump(files,open(os.path.join(a.out,'files.json'),'w'))
