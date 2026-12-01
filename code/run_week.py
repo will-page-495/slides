@@ -37,7 +37,7 @@ if os.path.exists(D+'prices.json'): PR=json.load(open(D+'prices.json'))
 import datetime as _dt
 def fresh(x,today,maxdays):
     r=PR.get(x['city']+'|'+x['country'])
-    if not r or not all(r.get(k) not in (None,'') for k in ('hotel','hotel_pp','nights','flight_pp','airport','month','checked')): return None
+    if not r or not all(r.get(k) not in (None,'') for k in ('hotel','hotel_pp','nights','flight_pp','airport','month','checked','daily')): return None
     try: age=(today-_dt.date.fromisoformat(r['checked'])).days
     except Exception: return None
     return r if 0<=age<=maxdays else None
@@ -55,9 +55,9 @@ def build(name,doc,outdir,today,maxdays):
         R.render(PH+ph,S.blocks_from_custom(x['custom'],price=pr,couples=couples),f'{outdir}/{fn}'); files.append(fn)
     blue=(0,172,255)
     checked=min([PR[x['city']+'|'+x['country']]['checked'] for x in doc['destinations'] if x['city'] not in unpriced] or [''])
-    note=(f"Prices checked {_dt.date.fromisoformat(checked).strftime('%-d %b %Y')}\n" if checked and not unpriced else "Some prices are estimates\n")
+    note=(f"Hotels checked {_dt.date.fromisoformat(checked).strftime('%-d %b %Y')}\n" if checked and not unpriced else "Some prices are estimates\n")
     blocks=[dict(text='Which one are you booking?\nComment below 👇',size=42),
-            dict(text=note+'Full trip prices\nwww.TripFlux.co\n(link in bio)',size=34,bg=blue,fg=(255,255,255),maxw=450)]
+            dict(text=note+'Flights extra: live prices\n+ full deal: www.TripFlux.co\n(link in bio)',size=34,bg=blue,fg=(255,255,255),maxw=450)]
     fn=f'{len(doc["destinations"])+2:02d}_final.jpg'; R.render(PH+final_photo(doc,used),blocks,f'{outdir}/{fn}'); files.append(fn)
     return files,unpriced
 def slug(t): return re.sub('-+','-',re.sub('[^a-z0-9]+','-',norm(t).replace("'",''))).strip('-')

@@ -8,7 +8,8 @@
   "flight_pp": 797,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 22
  },
  "Vilnius|Lithuania": {
   "hotel": "NARUTIS Hotel",
@@ -19,7 +20,8 @@
   "flight_pp": 53,
   "airport": "London Luton",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 22
  },
  "Cairo|Egypt": {
   "hotel": "InterContinental Cairo Semiramis by IHG",
@@ -30,7 +32,8 @@
   "flight_pp": 216,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 25
  },
  "Jaipur|India": {
   "hotel": "The Royal Hermitage",
@@ -41,7 +44,8 @@
   "flight_pp": 545,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 22
  },
  "Baku|Azerbaijan": {
   "hotel": "InterContinental Baku by IHG",
@@ -52,7 +56,8 @@
   "flight_pp": 303,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 25
  },
  "Hoi An|Vietnam": {
   "hotel": "Anio Boutique Hotel Hoian",
@@ -63,7 +68,8 @@
   "flight_pp": 814,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 20
  },
  "Isla Mujeres|Mexico": {
   "hotel": "Hotel Secreto",
@@ -74,7 +80,8 @@
   "flight_pp": 554,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 32
  },
  "Ohrid|North Macedonia": {
   "hotel": "Hotel Lido",
@@ -84,7 +91,8 @@
   "flight_pp": 203,
   "airport": "London Heathrow",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 45
  },
  "Sidi Bou Said|Tunisia": {
   "hotel": "Misk Villa - Boutique hôtel & Spa",
@@ -95,7 +103,8 @@
   "flight_pp": 143,
   "airport": "London Heathrow",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 35
  },
  "Vis|Croatia": {
   "hotel": "Hotel Issa",
@@ -105,7 +114,8 @@
   "flight_pp": 149,
   "airport": "London Heathrow",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 50
  },
  "Bacalar|Mexico": {
   "hotel": "Bacalari Boutique Hotel",
@@ -116,7 +126,8 @@
   "flight_pp": 554,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 45
  },
  "Gozo|Malta": {
   "hotel": "Il- Logga Boutique Hotel & Restaurant",
@@ -127,7 +138,8 @@
   "flight_pp": 59,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 38
  },
  "Valencia|Spain": {
   "hotel": "Mon Suites Benlliure",
@@ -138,7 +150,8 @@
   "flight_pp": 56,
   "airport": "London Luton",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 28
  },
  "Brașov|Romania": {
   "hotel": "Schuster",
@@ -149,7 +162,8 @@
   "flight_pp": 82,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 22
  },
  "Marrakech|Morocco": {
   "hotel": "Riad Bijoux Marrakech",
@@ -160,7 +174,8 @@
   "flight_pp": 68,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 22
  },
  "Sarajevo|Bosnia and Herzegovina": {
   "hotel": "Hotel Central",
@@ -171,7 +186,8 @@
   "flight_pp": 193,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 22
  },
  "Naples|Italy": {
   "hotel": "N'Art Suites",
@@ -182,7 +198,8 @@
   "flight_pp": 56,
   "airport": "London Luton",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 35
  },
  "Luxor|Egypt": {
   "hotel": "Sonesta St. George Hotel",
@@ -193,7 +210,8 @@
   "flight_pp": 363,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 22
  },
  "Interlaken|Switzerland": {
   "hotel": "Hotel Interlaken",
@@ -204,7 +222,8 @@
   "flight_pp": 84,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 55
  },
  "Bohinj|Slovenia": {
   "hotel": "Boutique Hotel Majerca",
@@ -215,7 +234,8 @@
   "flight_pp": 54,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 45
  },
  "Dolomites (Cortina d'Ampezzo)|Italy": {
   "hotel": "Ciasa Vervei",
@@ -226,7 +246,8 @@
   "flight_pp": 59,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 45
  },
  "Zakynthos|Greece": {
   "hotel": "Hotel Strada Marina",
@@ -236,7 +257,8 @@
   "flight_pp": 87,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 38
  },
  "Perast|Montenegro": {
   "hotel": "Hotel Conte",
@@ -246,7 +268,8 @@
   "flight_pp": 147,
   "airport": "London Luton",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 45
  },
  "Coron|Philippines": {
   "hotel": "Marina del Sol Resort & Yacht Club",
@@ -257,7 +280,8 @@
   "flight_pp": 1307,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 35
  },
  "Salzburg|Austria": {
   "hotel": "Boutiquehotel Amadeus",
@@ -268,7 +292,8 @@
   "flight_pp": 81,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 40
  },
  "Hallstatt|Austria": {
   "hotel": "Gasthof Grüner Baum",
@@ -278,7 +303,8 @@
   "flight_pp": 81,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 38
  },
  "Riga|Latvia": {
   "hotel": "Hotel Justus",
@@ -289,7 +315,8 @@
   "flight_pp": 69,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 30
  },
  "Munich|Germany": {
   "hotel": "Hotel Opera",
@@ -300,7 +327,8 @@
   "flight_pp": 105,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 42
  },
  "Reykjavik|Iceland": {
   "hotel": "Reykjavik Konsulat Hotel, Curio Collection by Hilton",
@@ -311,7 +339,8 @@
   "flight_pp": 72,
   "airport": "London Luton",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 26
  },
  "Tromsø|Norway": {
   "hotel": "Scandic Ishavshotel",
@@ -322,7 +351,8 @@
   "flight_pp": 66,
   "airport": "London Luton",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 72
  },
  "Verona|Italy": {
   "hotel": "Butterfly Verona",
@@ -333,7 +363,8 @@
   "flight_pp": 54,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 42
  },
  "Tallinn|Estonia": {
   "hotel": "Hotel Telegraaf",
@@ -344,7 +375,8 @@
   "flight_pp": 84,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 35
  },
  "Český Krumlov|Czechia": {
   "hotel": "Boutique Hotel Romantic",
@@ -355,7 +387,8 @@
   "flight_pp": 59,
   "airport": "London Luton",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 40
  },
  "Bergen|Norway": {
   "hotel": "Opus XVI,",
@@ -366,7 +399,8 @@
   "flight_pp": 93,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 52
  },
  "Innsbruck|Austria": {
   "hotel": "Hotel Mondschein",
@@ -377,7 +411,8 @@
   "flight_pp": 86,
   "airport": "London Luton",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 42
  },
  "Kraków|Poland": {
   "hotel": "Hotel Copernicus",
@@ -388,7 +423,8 @@
   "flight_pp": 59,
   "airport": "London Luton",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 30
  },
  "Athens|Greece": {
   "hotel": "AthensWas Design Hotel",
@@ -399,7 +435,8 @@
   "flight_pp": 91,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 28
  },
  "Prague|Czechia": {
   "hotel": "Allure Hotel & Residence Prague",
@@ -410,7 +447,8 @@
   "flight_pp": 59,
   "airport": "London Luton",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 35
  },
  "Tirana|Albania": {
   "hotel": "Lot Boutique Hotel by hotels and preference",
@@ -421,7 +459,8 @@
   "flight_pp": 40,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 18
  },
  "Gdańsk|Poland": {
   "hotel": "Hotel Hanza",
@@ -432,7 +471,8 @@
   "flight_pp": 49,
   "airport": "London Luton",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 22
  },
  "Florence|Italy": {
   "hotel": "Hotel Torre Guelfa",
@@ -443,7 +483,8 @@
   "flight_pp": 87,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 35
  },
  "Palermo|Italy": {
   "hotel": "Locanda Sette Fate SPA e Solarium",
@@ -454,7 +495,8 @@
   "flight_pp": 108,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 32
  },
  "Lisbon|Portugal": {
   "hotel": "Hotel da Baixa",
@@ -465,7 +507,8 @@
   "flight_pp": 86,
   "airport": "London Luton",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 32
  },
  "Tbilisi|Georgia": {
   "hotel": "TbiliSee Hotel",
@@ -476,7 +519,8 @@
   "flight_pp": 242,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 22
  },
  "Valletta|Malta": {
   "hotel": "The Barrister",
@@ -487,7 +531,8 @@
   "flight_pp": 54,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 38
  },
  "Berat|Albania": {
   "hotel": "Hotel Plaza Berat",
@@ -498,7 +543,8 @@
   "flight_pp": 40,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 18
  },
  "Ubud|Indonesia": {
   "hotel": "Ubud Village Hotel",
@@ -509,7 +555,8 @@
   "flight_pp": 638,
   "airport": "London Heathrow",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 18
  },
  "Kyoto|Japan": {
   "hotel": "Cross Hotel Kyoto",
@@ -520,7 +567,8 @@
   "flight_pp": 680,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 38
  },
  "Córdoba|Spain": {
   "hotel": "Hotel Boutique La Llave de la Judería",
@@ -531,7 +579,8 @@
   "flight_pp": 77,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 28
  },
  "Petra|Jordan": {
   "hotel": "Petra Marriott Hotel",
@@ -542,7 +591,8 @@
   "flight_pp": 346,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 30
  },
  "Pamukkale|Turkey": {
   "hotel": "Herakles Termal Otel",
@@ -553,7 +603,8 @@
   "flight_pp": 246,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 35
  },
  "Aswan|Egypt": {
   "hotel": "Nala Narty (نالا نارتي)",
@@ -564,7 +615,8 @@
   "flight_pp": 838,
   "airport": "London Heathrow",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 25
  },
  "Mestia|Georgia": {
   "hotel": "Latour Mestia",
@@ -575,7 +627,8 @@
   "flight_pp": 289,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 35
  },
  "Antigua|Guatemala": {
   "hotel": "Casa Donya Boutique Hotel & Spa",
@@ -586,7 +639,8 @@
   "flight_pp": 759,
   "airport": "London Heathrow",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 20
  },
  "Symi|Greece": {
   "hotel": "Hotel Aliki",
@@ -596,7 +650,8 @@
   "flight_pp": 224,
   "airport": "London Heathrow",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 40
  },
  "Porto|Portugal": {
   "hotel": "Chic & Basic Gravity",
@@ -607,7 +662,8 @@
   "flight_pp": 71,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 30
  },
  "Ljubljana|Slovenia": {
   "hotel": "Hotel Slon Ljubljana",
@@ -618,7 +674,8 @@
   "flight_pp": 75,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 36
  },
  "Merzouga|Morocco": {
   "hotel": "Auberge Kasbah Mohayut",
@@ -628,7 +685,8 @@
   "flight_pp": 68,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 45
  },
  "Ksamil|Albania": {
   "hotel": "Hotel Alberto",
@@ -638,7 +696,8 @@
   "flight_pp": 187,
   "airport": "London Heathrow",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 30
  },
  "Istanbul|Turkey": {
   "hotel": "Sura Design Hotel & Suites",
@@ -649,7 +708,8 @@
   "flight_pp": 147,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 28
  },
  "Bruges|Belgium": {
   "hotel": "Hotel Navarra Brugge",
@@ -660,7 +720,8 @@
   "flight_pp": 109,
   "airport": "London Heathrow",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 35
  },
  "Vík|Iceland": {
   "hotel": "Hotel Kría",
@@ -670,7 +731,8 @@
   "flight_pp": 88,
   "airport": "London Luton",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 50
  },
  "Lagos|Portugal": {
   "hotel": "Hotel Dom Manuel I",
@@ -681,7 +743,8 @@
   "flight_pp": 41,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 45
  },
  "Nusa Penida|Indonesia": {
   "hotel": "Māua Nusa Penida",
@@ -692,7 +755,8 @@
   "flight_pp": 644,
   "airport": "London Heathrow",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 35
  },
  "Lucerne|Switzerland": {
   "hotel": "Hotel Schlüssel Luzern",
@@ -703,7 +767,8 @@
   "flight_pp": 77,
   "airport": "Manchester",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 52
  },
  "Mykonos|Greece": {
   "hotel": "Hotel Philippi",
@@ -713,7 +778,8 @@
   "flight_pp": 231,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 75
  },
  "Toledo|Spain": {
   "hotel": "Hotel Boutique Posada de Sillería",
@@ -724,7 +790,8 @@
   "flight_pp": 42,
   "airport": "London Luton",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 32
  },
  "Budapest|Hungary": {
   "hotel": "Aria Hotel Budapest by Library Hotel Collection",
@@ -735,7 +802,8 @@
   "flight_pp": 64,
   "airport": "London Luton",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 25
  },
  "Venice|Italy": {
   "hotel": "Ca 'Nigra Lagoon Resort - Venice",
@@ -746,7 +814,8 @@
   "flight_pp": 56,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 25
  },
  "Fes|Morocco": {
   "hotel": "Dar Tahri & SPA",
@@ -757,7 +826,8 @@
   "flight_pp": 186,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 22
  },
  "Essaouira|Morocco": {
   "hotel": "Riad Babette",
@@ -768,7 +838,8 @@
   "flight_pp": 205,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 28
  },
  "Chiang Mai|Thailand": {
   "hotel": "Arun Dara Villa",
@@ -779,7 +850,8 @@
   "flight_pp": 513,
   "airport": "London Heathrow",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 14
  },
  "Krabi|Thailand": {
   "hotel": "Red Ginger Chic Resort",
@@ -790,7 +862,8 @@
   "flight_pp": 916,
   "airport": "London Heathrow",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 22
  },
  "Zanzibar|Tanzania": {
   "hotel": "Toa Hotel & Spa",
@@ -801,7 +874,8 @@
   "flight_pp": 722,
   "airport": "London Heathrow",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 22
  },
  "Tulum|Mexico": {
   "hotel": "Hotel Bardo",
@@ -812,7 +886,8 @@
   "flight_pp": 546,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 42
  },
  "Koh Lipe|Thailand": {
   "hotel": "Castaway Resort Koh Lipe",
@@ -823,7 +898,8 @@
   "flight_pp": 739,
   "airport": "London Heathrow",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 30
  },
  "Cartagena|Colombia": {
   "hotel": "ANANDÁ HOTEL BOUTIQUE",
@@ -834,7 +910,8 @@
   "flight_pp": 862,
   "airport": "London Heathrow",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 38
  },
  "Holbox|Mexico": {
   "hotel": "Hotel Para Ti",
@@ -845,7 +922,8 @@
   "flight_pp": 554,
   "airport": "London Gatwick",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 45
  },
  "Samarkand|Uzbekistan": {
   "hotel": "Kosh Havuz boutique hotel",
@@ -856,7 +934,8 @@
   "flight_pp": 578,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 22
  },
  "Belgrade|Serbia": {
   "hotel": "Boutique Hotel Museum",
@@ -867,7 +946,8 @@
   "flight_pp": 55,
   "airport": "London Luton",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 28
  },
  "Plitvice Lakes|Croatia": {
   "hotel": "Hotel Jezero",
@@ -877,7 +957,8 @@
   "flight_pp": 61,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 40
  },
  "Polignano a Mare|Italy": {
   "hotel": "Suite 10 | Boutique Hotel Polignano a Mare (Puglia)",
@@ -888,7 +969,8 @@
   "flight_pp": 68,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 20
  },
  "Paraty|Brazil": {
   "hotel": "Pousada do Sandi",
@@ -899,7 +981,8 @@
   "flight_pp": 698,
   "airport": "London Heathrow",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 38
  },
  "Oaxaca|Mexico": {
   "hotel": "Hotel con Corazón Oaxaca",
@@ -910,6 +993,7 @@
   "flight_pp": 1005,
   "airport": "London Heathrow",
   "month": "February",
-  "checked": "2026-11-30"
+  "checked": "2026-11-30",
+  "daily": 22
  }
 }
