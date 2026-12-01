@@ -11,6 +11,7 @@ D=ROOT+'/data/'; PH=ROOT+'/photos/'
 picks=json.load(open(D+'picks.json')); A=json.load(open(D+'aesthetic.json'))
 BAN={'Santorini/f6_312.jpg','Zakynthos/f5_091.jpg'}|set(json.load(open(D+'banned.json')))
 cov=json.load(open(D+'covers.json'))
+NEEDS=json.load(open(D+'needs_better_photo.json')) if os.path.exists(D+'needs_better_photo.json') else {}
 match=json.load(open(D+'photo_match.json')); fold={(h['city'],h['country']):h['folder'] for h in match['have']}
 sid=json.load(open(D+'site_ids.json'))
 RAW='https://raw.githubusercontent.com/will-page-495/slides/main/'
@@ -49,6 +50,7 @@ def build(name,doc,outdir,today,maxdays):
     couples=bool(COUPLES.search(doc['title'])); unpriced=[]
     for i,x in enumerate(doc['destinations']):
         f=folder(x); ph=f+'/'+picks[f]; used.add(ph)
+        if f in NEEDS: print('PHOTO WARNING:',f,'-',NEEDS[f]); unpriced_warn=True
         fn=f"{i+2:02d}_{re.sub('[^A-Za-z]','',norm(x['city']))}.jpg"
         pr=fresh(x,today,maxdays)
         if not pr: unpriced.append(x['city'])
