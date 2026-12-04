@@ -17,17 +17,18 @@ def blocks_from_custom(custom, BLUE=(0,172,255), price=None, couples=False):
     head,tag=L[0],L[1]; rest=L[2:]
     city=re.sub(r'^\W+','',head).split(',')[0].strip()
     out=[dict(text=head,size=42),dict(text=tag,size=34)]
+    # 4 Dec 2026 (evening): Will wants the ORIGINAL layout back (the Mykonos slide that got 8.5k views):
+    # Budget / Things to do / Where to stay / Fly to / Tip / "Unlock the full guide @ www.TripFlux.co".
+    # Only the numbers change: Budget = checked hotel pp + estimated food, flights excluded and labelled.
     if price:
-        # 4 Dec 2026: ONE price per slide (views fell after 30 Nov when slides carried 4 money boxes).
-        # Budget = checked hotel price pp + estimated food/activities, per person, flights excluded.
         n=int(price['nights']); nt='night' if n==1 else 'nights'
-        out.append(dict(text=f"{m(land_pp(price))} pp for {n} {nt}\nhotel + food, no flights",size=34))
-        out.append(dict(text=f"Stay: {price['hotel']}",size=34))
+        budget=f"Budget: {m(land_pp(price))} pp for {n} {nt} (excl. flights)"
     i=0
     while i<len(rest):
         ln=rest[i]
         if ln.startswith('Budget'):
-            if not price:
+            if price: out.append(dict(text=budget,size=34))
+            else:
                 ln=re.sub(r'^Budget:?\s*','Budget: ',ln); ln=re.sub(r'\b1 nights\b','1 night',ln)
                 out.append(dict(text=ln+' (est., flights extra)',size=34))
         elif ln.startswith('Things to do'):
@@ -35,11 +36,9 @@ def blocks_from_custom(custom, BLUE=(0,172,255), price=None, couples=False):
             while i<len(rest) and rest[i].lstrip().startswith('•'): items.append(rest[i].strip()); i+=1
             out.append(dict(text='Things to do:\n'+'\n'.join(items),size=34)); continue
         elif ln.startswith('Where to stay'):
-            if not price: out.append(dict(text='Where to stay:\n'+ln.split(':',1)[1].strip(),size=34))
-        elif ln.startswith('Fly to') and price: pass
+            out.append(dict(text='Where to stay:\n'+(price['hotel'] if price else ln.split(':',1)[1].strip()),size=34))
         elif '@' in ln and 'TripFlux' in ln:
-            cta=pick_cta(city,couples)
-            out.append(dict(text=f'{cta}:\nwww.TripFlux.co\n(link in bio)',size=34,bg=BLUE,fg=(255,255,255),maxw=450))
+            out.append(dict(text='Unlock the full guide @\nwww.TripFlux.co\n(link in bio)',size=34,bg=BLUE,fg=(255,255,255),maxw=450))
         else: out.append(dict(text=ln,size=34))
         i+=1
     return out
