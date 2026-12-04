@@ -5,23 +5,24 @@ def pick_cta(city,couples=False):
     c=CTAS[int(hashlib.md5(city.encode()).hexdigest(),16)%3]
     return 'Check flights + book for two' if (couples and c=='Check flights + book this trip') else c
 def m(x): return '£{:,.0f}'.format(float(x))
+def land_pp(price):
+    """Per-person budget shown on slides: checked hotel price pp + estimated daily spend x (nights+1). Excludes flights."""
+    n=int(price['nights']); return float(price['hotel_pp'])+float(price['daily'])*(n+1)
 def blocks_from_custom(custom, BLUE=(0,172,255), price=None, couples=False):
     """NEW 1 Dec 2026: slides show land costs only (hotel + food/activities), clearly labelled excl. flights, and send people to the site for live flight prices + the full deal.
     custom = the calendar doc's slide text. price = checked price row (data/prices.json) or None.
-    With a price: Budget/Where to stay/Fly to lines are replaced by Stay + Flights (+ for two on couples videos).
+    With a price (4 Dec 2026): Budget/Where to stay/Fly to lines are replaced by ONE budget line (hotel + food pp, excl. flights) + Stay: hotel name.
     Without one: the old estimate is kept but labelled 'est.' so it is never shown as a checked price."""
     L=[x for x in custom.split('\n') if x.strip()!='']
     head,tag=L[0],L[1]; rest=L[2:]
     city=re.sub(r'^\W+','',head).split(',')[0].strip()
     out=[dict(text=head,size=42),dict(text=tag,size=34)]
     if price:
+        # 4 Dec 2026: ONE price per slide (views fell after 30 Nov when slides carried 4 money boxes).
+        # Budget = checked hotel price pp + estimated food/activities, per person, flights excluded.
         n=int(price['nights']); nt='night' if n==1 else 'nights'
-        out.append(dict(text=f"Stay: {price['hotel']}\n{m(price['hotel_pp'])} pp for {n} {nt}",size=34))
-        days=n+1; spend=float(price['daily'])*days; land=float(price['hotel_pp'])+spend
-        out.append(dict(text=f"Food + activities:\n~{m(spend)} pp (est., {days} days)",size=34))
-        if couples: out.append(dict(text=f"{m(2*land)} for two\nstay + food, excl. flights",size=34))
-        else: out.append(dict(text=f"{m(land)} pp\nstay + food, excl. flights",size=34))
-        out.append(dict(text="Flights extra: see live\nfares at www.TripFlux.co",size=34))
+        out.append(dict(text=f"{m(land_pp(price))} pp for {n} {nt}\nhotel + food, no flights",size=34))
+        out.append(dict(text=f"Stay: {price['hotel']}",size=34))
     i=0
     while i<len(rest):
         ln=rest[i]

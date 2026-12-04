@@ -46,7 +46,7 @@ COUPLES=re.compile(r'couple|romantic|for two|partner|honeymoon|anniversary',re.I
 def build(name,doc,outdir,today,maxdays):
     os.makedirs(outdir,exist_ok=True); files=[]; used=set()
     c=pick_cover(name,doc,used); used.add(c)
-    R.render_title(PH+c,doc['title'],f'{outdir}/01_cover.jpg'); files.append(f'01_cover.jpg')
+    R.render_title(PH+c,doc.get('cover') or doc['title'],f'{outdir}/01_cover.jpg'); files.append(f'01_cover.jpg')
     couples=bool(COUPLES.search(doc['title'])); unpriced=[]
     for i,x in enumerate(doc['destinations']):
         f=folder(x); ph=f+'/'+picks[f]; used.add(ph)
