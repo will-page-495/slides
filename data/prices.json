@@ -262,14 +262,15 @@
  },
  "Perast|Montenegro": {
   "hotel": "Hotel Conte",
-  "hotel_pp": 294,
-  "source": "TripFlux site hotel; flights from manual Skyscanner/Expedia check (user, Nov 2026)",
+  "hotel_pp": 130,
+  "source": "Booking.com (hotel, GBP); flight from eDreams, EUR per person, not converted",
   "nights": 3,
   "flight_pp": 147,
   "airport": "London Luton",
   "month": "February",
-  "checked": "2026-11-30",
-  "daily": 45
+  "checked": "2026-12-08",
+  "daily": 45,
+  "link": "https://www.booking.com/hotel/me/restoran-conte.html?aid=8132308&checkin=2027-02-19&checkout=2027-02-22&no_rooms=1&group_adults=2&selected_currency=GBP&label=mcp_rid-cb27d55718ca40c3"
  },
  "Coron|Philippines": {
   "hotel": "Marina del Sol Resort & Yacht Club",
@@ -950,14 +951,14 @@
   "daily": 28
  },
  "Plitvice Lakes|Croatia": {
-  "hotel": "Hotel Jezero",
-  "hotel_pp": 210,
-  "source": "TripFlux site hotel; flights from manual Skyscanner/Expedia check (user, Nov 2026)",
-  "nights": 2,
+  "hotel": "Plitvice Inn",
+  "hotel_pp": 106,
+  "source": "Booking.com (hotel, GBP); flight from eDreams, EUR per person, not converted",
+  "nights": 3,
   "flight_pp": 61,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-11-30",
+  "checked": "2026-12-08",
   "daily": 40
  },
  "Polignano a Mare|Italy": {
@@ -1049,15 +1050,15 @@
   "flight_currency": "EUR (eDreams, not converted)"
  },
  "Dubrovnik|Croatia": {
-  "hotel": "Rixos Premium Dubrovnik",
-  "hotel_pp": 228,
-  "source": "DirectBooker direct rate (hotel, GBP); flight from eDreams, EUR per person, not converted",
-  "link": "https://www.directbooker.ai/book/COe8qJkBGAEghKMBKAN5I8sZOLPq5VI?KmvvNQ",
+  "hotel": "Casa Rosa Dubrovnik",
+  "hotel_pp": 203,
+  "source": "Booking.com (hotel, GBP); flight from eDreams, EUR per person, not converted",
+  "link": "https://www.booking.com/hotel/hr/casa-rosa-dubrovnik.html?aid=8132308&checkin=2027-02-19&checkout=2027-02-22&no_rooms=1&group_adults=2&selected_currency=GBP&label=mcp_rid-26f6478fff9408dd",
   "nights": 3,
   "flight_pp": 224,
   "airport": "London Stansted",
   "month": "February",
-  "checked": "2026-12-06",
+  "checked": "2026-12-08",
   "daily": 45,
   "flight_currency": "EUR (eDreams, not converted)"
  },
